@@ -47,10 +47,6 @@ int main(int argc, char** argv) {
         }
     }
     
-    for (int i = 0; i < counter; ++i) {
-        printf("Id: %d Freq: %d\n", ids[i], freqs[i]);
-    }
-    
     // part 1
     int m1, m2, m3;
     int idx1, idx2, idx3;
